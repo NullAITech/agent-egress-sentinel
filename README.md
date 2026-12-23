@@ -13,8 +13,8 @@
 
 ![Agent Egress Sentinel Hero Banner](public/assets/banner.png)
 
-- **Zoth Studio v2 Route**: [https://zoth.nullai.tech/tools/agent-egress-sentinel](https://zoth.nullai.tech/tools/agent-egress-sentinel)
-- **Repository**: [https://github.com/1nc0gn30/agent-egress-sentinel](https://github.com/1nc0gn30/agent-egress-sentinel)
+- **Zoth Studio v2 Route**: [https://zoth.tech/tools/agent-egress-sentinel](https://zoth.tech/tools/agent-egress-sentinel)
+- **Repository**: [https://github.com/NullAITech/agent-egress-sentinel](https://github.com/NullAITech/agent-egress-sentinel)
 - **Loopback Endpoints**: Web Radar `http://127.0.0.1:8095` • Egress Proxy `http://127.0.0.1:8195`
 
 | Web Radar `127.0.0.1:8095` | Egress Proxy `127.0.0.1:8195` | Runtime dependencies `0` | Quarantine modes `4` |
@@ -23,7 +23,7 @@
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/agent-egress-sentinel.git
+git clone https://github.com/NullAITech/agent-egress-sentinel.git
 cd agent-egress-sentinel
 python3 -m pip install -e .
 
